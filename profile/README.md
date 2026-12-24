@@ -17,8 +17,10 @@ projects.
 | [cli](https://github.com/LogBrewCo/cli) | The `logbrew` CLI (`npx logbrew-cli@latest setup`), JSON output for scripts and agents, local collector, stdio MCP server, and GitHub Action |
 | [mcp](https://github.com/LogBrewCo/mcp) | The hosted MCP server at `https://logbrew.co/mcp` for any AI agent or MCP client |
 | [observability](https://github.com/LogBrewCo/observability) | Agent skills (`npx skills add LogBrewCo/observability`) and plugins for Claude Code, Codex, Cursor, Gemini CLI, Antigravity, Kiro, and other agents, also on the [Tessl registry](https://tessl.io/registry/logbrew/logbrew) |
-| [docs](https://github.com/LogBrewCo/docs) | The source of [docs.logbrew.co](https://docs.logbrew.co) |
+| [docs](https://github.com/LogBrewCo/docs) | The source of [docs.logbrew.co](https://docs.logbrew.co/introduction) |
 | [homebrew-tap](https://github.com/LogBrewCo/homebrew-tap) | Homebrew formula for the `logbrew` CLI |
+| [scoop-bucket](https://github.com/LogBrewCo/scoop-bucket) | Windows Scoop bucket for the `logbrew` CLI |
+| [logbrew-buildkite-plugin](https://github.com/LogBrewCo/logbrew-buildkite-plugin) | Buildkite plugin that sends step logs and failure issues to LogBrew |
 
 ## Guides and agent discovery
 
