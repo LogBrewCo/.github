@@ -16,7 +16,7 @@ projects.
 | [sdk](https://github.com/LogBrewCo/sdk) | 49 open-source SDK packages for JavaScript, TypeScript, Python, Go, Java, Kotlin, Swift, Objective-C, .NET, Ruby, PHP, Rust, C, C++, and Unity, including web, server, queue (BullMQ, KafkaJS, RabbitMQ, Amazon SQS), and AI agent (LangChain, LlamaIndex, OpenAI Agents SDK) frameworks |
 | [cli](https://github.com/LogBrewCo/cli) | The `logbrew` CLI (`npx logbrew-cli@latest setup`), JSON output for scripts and agents, local collector, stdio MCP server, and GitHub Action |
 | [mcp](https://github.com/LogBrewCo/mcp) | The [hosted MCP server](https://logbrew.co/en/mcp-server) at `https://logbrew.co/mcp` for any AI agent or MCP client |
-| [observability](https://github.com/LogBrewCo/observability) | Agent skills (`npx skills add LogBrewCo/observability`) and plugins for Claude Code, Codex, Cursor, Gemini CLI, Antigravity, Kiro, and other agents, also on the [Tessl registry](https://tessl.io/registry/logbrew/logbrew) and [skills.sh](https://www.skills.sh/logbrewco/observability) |
+| [observability](https://github.com/LogBrewCo/observability) | Agent skills (`npx skills add LogBrewCo/observability`) and plugins for Claude Code, Codex, Grok Build (formerly Cursor), Gemini CLI, Antigravity, Kiro, and other agents, also on the [Tessl registry](https://tessl.io/registry/logbrew/logbrew) and [skills.sh](https://www.skills.sh/logbrewco/observability) |
 | [docs](https://github.com/LogBrewCo/docs) | The source of [docs.logbrew.co](https://docs.logbrew.co/introduction) |
 | [homebrew-tap](https://github.com/LogBrewCo/homebrew-tap) | Homebrew formula for the `logbrew` CLI |
 | [scoop-bucket](https://github.com/LogBrewCo/scoop-bucket) | Windows Scoop bucket for the `logbrew` CLI |
