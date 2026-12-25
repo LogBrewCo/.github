@@ -4,8 +4,8 @@ from your apps with a LogBrew SDK or over OpenTelemetry (OTLP/HTTP), then read
 it from the web app, the `logbrew` CLI, the REST API, or the hosted MCP server
 at `https://logbrew.co/mcp`.
 
-Start on the [free tier](https://logbrew.co/en/pricing) with no card needed:
-100,000 errors, 50 GB of logs and actions, 50 GB of metrics, and 50 million
+Every account starts with a [generous free tier, no card needed](https://logbrew.co/en/pricing):
+100,000 errors, 50 GB of logs and actions, 50 GB of app metrics, and 50 million
 trace spans a month, with 30-day retention and unlimited team members and
 projects.
 
@@ -15,8 +15,8 @@ projects.
 | --- | --- |
 | [sdk](https://github.com/LogBrewCo/sdk) | 49 open-source SDK packages for JavaScript, TypeScript, Python, Go, Java, Kotlin, Swift, Objective-C, .NET, Ruby, PHP, Rust, C, C++, and Unity, including web, server, queue (BullMQ, KafkaJS, RabbitMQ, Amazon SQS), and AI agent (LangChain, LlamaIndex, OpenAI Agents SDK) frameworks |
 | [cli](https://github.com/LogBrewCo/cli) | The `logbrew` CLI (`npx logbrew-cli@latest setup`), JSON output for scripts and agents, local collector, stdio MCP server, and GitHub Action |
-| [mcp](https://github.com/LogBrewCo/mcp) | The hosted MCP server at `https://logbrew.co/mcp` for any AI agent or MCP client |
-| [observability](https://github.com/LogBrewCo/observability) | Agent skills (`npx skills add LogBrewCo/observability`) and plugins for Claude Code, Codex, Cursor, Gemini CLI, Antigravity, Kiro, and other agents, also on the [Tessl registry](https://tessl.io/registry/logbrew/logbrew) |
+| [mcp](https://github.com/LogBrewCo/mcp) | The [hosted MCP server](https://logbrew.co/en/mcp-server) at `https://logbrew.co/mcp` for any AI agent or MCP client |
+| [observability](https://github.com/LogBrewCo/observability) | Agent skills (`npx skills add LogBrewCo/observability`) and plugins for Claude Code, Codex, Cursor, Gemini CLI, Antigravity, Kiro, and other agents, also on the [Tessl registry](https://tessl.io/registry/logbrew/logbrew) and [skills.sh](https://www.skills.sh/logbrewco/observability) |
 | [docs](https://github.com/LogBrewCo/docs) | The source of [docs.logbrew.co](https://docs.logbrew.co/introduction) |
 | [homebrew-tap](https://github.com/LogBrewCo/homebrew-tap) | Homebrew formula for the `logbrew` CLI |
 | [scoop-bucket](https://github.com/LogBrewCo/scoop-bucket) | Windows Scoop bucket for the `logbrew` CLI |
@@ -39,6 +39,8 @@ with the [MCP guide](https://docs.logbrew.co/guides/mcp) or the
 | Product index for agents | [logbrew.co/llms.txt](https://logbrew.co/llms.txt) |
 | Documentation index for agents | [docs.logbrew.co/llms.txt](https://docs.logbrew.co/llms.txt) |
 | Agent skill for LogBrew | [docs.logbrew.co/skill.md](https://docs.logbrew.co/skill.md) |
+| Hosted MCP server | [logbrew.co/en/mcp-server](https://logbrew.co/en/mcp-server) ([server card](https://logbrew.co/.well-known/mcp/server-card.json)) |
+| Agent skills index | [logbrew.co/.well-known/agent-skills/index.json](https://logbrew.co/.well-known/agent-skills/index.json) |
 | Agent card | [logbrew.co/.well-known/agent-card.json](https://logbrew.co/.well-known/agent-card.json) |
 | OpenAPI 3.1 specification | [logbrew.co/openapi.json](https://logbrew.co/openapi.json) ([APIs.io](https://apis.io/providers/logbrew/)) |
 
